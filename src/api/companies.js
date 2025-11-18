@@ -77,6 +77,34 @@ export async function fetchCompanies() {
             industry: 'Engineering & R&D',
             employees: 1700
         },
+        {
+            id: 12,
+            name: 'Concentrix',
+            location: 'Visakhapatnam',
+            industry: 'BPO',
+            employees: 3000
+        },
+        {
+            id: 13,
+            name: 'WNS Global Services',
+            location: 'Visakhapatnam',
+            industry: 'ITES / BPM',
+            employees: 1800
+        },
+        {
+            id: 14,
+            name: 'Facebook (Meta)',
+            location: 'Hyderabad',
+            industry: 'Social Media',
+            employees: 3000
+        },
+        {
+            id: 15,
+            name: 'Apple Development Center',
+            location: 'Hyderabad',
+            industry: 'Technology',
+            employees: 4000
+        }
 
     ];
 
