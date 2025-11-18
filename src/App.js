@@ -34,7 +34,7 @@ export default function App() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
-
+        
         <select value={locationFilter} onChange={(e) => setLocationFilter(e.target.value)}>
           {locations.map((l) => <option key={l}>{l}</option>)}
         </select>

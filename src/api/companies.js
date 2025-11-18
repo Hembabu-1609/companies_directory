@@ -5,7 +5,7 @@ export async function fetchCompanies() {
             name: 'Amazon Development Center',
             location: 'Hyderabad',
             industry: 'E-commerce & Cloud',
-            employees: 15000
+            employees: 1500
         },
         {
             id: 2,
@@ -61,7 +61,7 @@ export async function fetchCompanies() {
             name: 'Cognizant',
             location: 'Hyderabad',
             industry: 'IT Services',
-            employees: 22000
+            employees: 2000
         },
         {
             id: 10,
